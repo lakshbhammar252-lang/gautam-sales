@@ -283,8 +283,8 @@ const productData = {
         {
             id: "ring_1KG",
             name: "રિંગ 1 KG",
-            price: "₹250",
-            numericPrice: 250
+            price: "₹290",
+            numericPrice: 290
         }
 
     ],
